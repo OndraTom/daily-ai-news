@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Daily AI news</title>
+<meta name="description" content="How the daily AI news digest is made and filtered.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ondratom.github.io/daily-ai-news/about/">
+<meta property="og:title" content="About · Daily AI news">
+<meta property="og:description" content="How the daily AI news digest is made and filtered.">
+<meta property="og:image" content="https://ondratom.github.io/daily-ai-news/assets/cover.png">
+<meta name="theme-color" content="#0F1115">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/cover.png">
+<link rel="alternate" type="application/rss+xml" title="Daily AI news" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400&family=Newsreader:opsz,wght@6..72,400..700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+<noscript><style>.player > :not(audio) { display: none !important; } .player audio { display: block !important; } .nav { display: flex !important; } .menu-button { display: none !important; }</style></noscript>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../"><img src="../assets/logo.svg" width="32" height="32" alt=""><span>Daily AI news</span></a>
+  <nav class="nav"><a href="../archive/">Archive</a><a href="../about/">About</a><a href="../feed.xml">RSS</a></nav>
+  <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+</header>
+<div class="menu" id="menu" hidden>
+  <div class="menu-panel"><a class="menu-item" href="../archive/"><svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><span class="menu-text"><b>Archive</b><small>Older issues from the last 3 months</small></span><svg class="menu-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a><a class="menu-item" href="../about/"><svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span class="menu-text"><b>About</b><small>How the digest is made and filtered</small></span><svg class="menu-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a><a class="menu-item" href="../feed.xml"><svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg><span class="menu-text"><b>RSS</b><small>Subscribe in your feed reader or podcast app</small></span><svg class="menu-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a><p class="menu-footer">New issue every morning · Issue #18</p></div>
+  <div class="menu-backdrop"></div>
+</div>
+
+<main class="column">
+<header class="masthead">
+  <p class="issue-meta"><span class="issue-no">About</span></p>
+  <h1 class="issue-title">How the digest is made</h1>
+  <p class="issue-note">A short daily read and listen on what changed in AI for people who build software.</p>
+</header>
+<section class="prose">
+  <p>Every morning a script reads the last day of posts from one curated X list of AI researchers, engineers and tool makers. An AI model (Claude) then reads all of them, drops the personal posts, jokes and repeats, merges posts about the same story, and writes the issue. Every item links the posts it came from.</p>
+  <p>The same issue is rewritten as a short spoken episode and read by an AI voice (Kokoro). You can play it at the top of each issue, or subscribe in a podcast app with the <a href="../feed.xml">RSS feed</a>.</p>
+  <h2>What gets in</h2>
+  <ul>
+    <li>New models, prices, limits and API changes</li>
+    <li>Coding tools and agents, and techniques you can try</li>
+    <li>Research and benchmarks with a practical consequence</li>
+    <li>Local and open-weight AI</li>
+    <li>Security incidents in AI tooling and the software supply chain</li>
+    <li>Policy and industry moves that change which tools you can use</li>
+    <li>Major software engineering news beyond AI</li>
+  </ul>
+  <h2>What the labels mean</h2>
+  <dl class="facts legend-facts"><div class="fact"><dt><span class="chip chip-confirmed"><i></i>CONFIRMED</span></dt><dd>An official source, or several independent ones.</dd></div><div class="fact"><dt><span class="chip chip-reported"><i></i>REPORTED</span></dt><dd>One source, second-hand, or not verifiable from the posts.</dd></div><div class="fact"><dt><span class="chip chip-disputed"><i></i>DISPUTED</span></dt><dd>People contradict it.</dd></div><div class="fact"><dt><span class="chip chip-opinion"><i></i>OPINION</span></dt><dd>A person&#x27;s take or interpretation.</dd></div><div class="fact"><dt><span class="chip chip-notlaw"><i></i>NOT LAW</span></dt><dd>A bill or proposal, not in force.</dd></div></dl>
+  <h2>Read with care</h2>
+  <p>The digest only reports what the posts say; it does not check the linked articles. Numbers and claims can be wrong or out of context, so follow the source links before you rely on something. Each issue ends with what was left out, so you can see what the filter dropped.</p>
+  <p>Issues stay online for three months, audio for a week.</p>
+</section>
+</main>
+</body>
+</html>
